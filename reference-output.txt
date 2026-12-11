@@ -1,0 +1,7 @@
+P(Z=1)=0.498  | class0: 0.017 class1: 0.991
+total exposure min/max: 0.9999999999999997 1.0000000000000004
+H(Z) test = 1.000 bits
+k0 total exposure                             dim=   1  I_lb=0.000 bits  acc=0.496
+k1 concentration (HHI of node strengths)      dim=   1  I_lb=0.915 bits  acc=0.988
+k2 strength vectors (in,out)                  dim=  40  I_lb=0.821 bits  acc=0.988
+k3 full exposure matrix                       dim= 400  I_lb=0.835 bits  acc=0.988
